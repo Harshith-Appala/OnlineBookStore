@@ -1,6 +1,22 @@
 # BookNest — Week 1
 
-Week 1 submission: **Home** and **Book Catalog** pages. Ee folder lo Week 1 ki avasaramaina app files maatrame unnayi. Catalog lo search Java controller dwara sample list ni filter chestundi. Finance, programming, stock market books kuda sample catalog lo unnayi; database operations next stages lo add cheyyali. Header/footer lo project author HARSHITH ani kanipistundi.
+BookNest is an online bookstore web application for the Advanced Server Side Programming project.
+
+## Week 1 pages
+
+This week's submission contains two standalone pages:
+
+1. **Home** (`/`) — introduces the bookstore and highlights selected books.
+2. **Book Catalog** (`/catalog`) — shows the book collection and supports search by title, author, or genre.
+
+The header and footer are shared JSP fragments; they are not additional standalone pages. The catalog currently uses sample data. Database features will be added in later weekly stages.
+
+## Technologies
+
+- Java 17 and Spring Boot 2.7.18
+- JSP and JSTL for server-rendered web pages
+- Embedded Apache Tomcat 9
+- HTML, CSS, JavaScript, and Maven
 
 ## Run locally
 
@@ -10,29 +26,18 @@ Requirements: JDK 17+ and Maven 3.6+.
 mvn spring-boot:run
 ```
 
-Open `http://localhost:8080`. WAR build cheyyadaniki `mvn clean package`; `target/booknest-week-01.war` ni Tomcat 9 `webapps` folder lo deploy cheyyachu.
+Open <http://localhost:8080>. To build a WAR for Tomcat 9:
+
+```sh
+mvn -DskipTests package
+```
+
+The WAR is created at `target/booknest-week-01.war`.
 
 ## Weekly plan
 
-- Week 1: Home + Catalog (current submission)
-- Week 2: Book details + Registration; add MySQL and save accounts
-- Week 3: Login + Cart; add password check and session cart
-- Week 4: Checkout + Orders; save order and order items in the database
-- Week 5: Admin login + Inventory page; add book create, edit, and delete
-
-GitHub lo ee Week 1 project files maatrame upload cheyyi. Prathi next week tarvata aa week files add chesi, separate commit pettu. Full project folder ni ippude upload chesthe progress history one-shot laga kanipinchachu. Exact marking mee ma’am rubric batti untundi.
-
-## Upload Week 1 to your GitHub repository
-
-First, GitHub lo mee own repository create/open chesi HTTPS link copy chesuko. Tarvata Terminal lo:
-
-```sh
-git clone <YOUR-REPO-HTTPS-LINK>
-cd <YOUR-REPO-FOLDER>
-cp -R /path/to/week-01/. .
-git add .
-git commit -m "Week 1: Home and catalog pages"
-git push origin main
-```
-
-`/path/to/week-01` ni ee folder unna actual location tho replace cheyyi. Existing repository lo files already unte, `cp` mundu aa files backup pettuko. Nee own repo link ni share chesthe, exact command lo path ni niku set chesi cheppagalanu.
+- Week 1: Home and Catalog pages
+- Week 2: Book Details and Registration; connect MySQL and save accounts
+- Week 3: Login and Cart; add password checks and session cart
+- Week 4: Checkout and Orders; save order data in the database
+- Week 5: Admin Login and Inventory; add create, edit, and delete operations
