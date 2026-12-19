@@ -26,7 +26,7 @@ Requirements: JDK 17+ and Maven 3.6+.
 mvn spring-boot:run
 ```
 
-Open <http://localhost:8080>. To build a WAR for Tomcat 9:
+Run the command above to start this Week 1 app on your computer. To build a WAR for Tomcat 9:
 
 ```sh
 mvn -DskipTests package
